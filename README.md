@@ -21,23 +21,46 @@ Mon parcours allie fondements mathématiques, statistiques, économétrie et pro
 - **🧮 Calcul Scientifique & Applications :** Calcul numérique • Algèbre linéaire appliquée • Méthodes mathématiques • Optimisation • Traitement et compression d'images
 
 
-## 🚀 Projets phares
+## 🚀 Projets & Réalisations
 
-- **📊 [Dashboards SQL & BigQuery](https://github.com/yazidhadjali75-rgb/dashboards-sql-bigquery)** — *Data Analytics & Business Intelligence*  
-  Exploitation de données avec SQL et BigQuery, analyse et conception de tableaux de bord interactifs avec Looker Studio.
+### 📊 Data Analytics & Business Intelligence
 
-- **⚙️ [Pipeline de ventes ETL](https://github.com/yazidhadjali75-rgb/pipeline-ventes-etl)** — *Data Engineering*  
-  Conception d'un pipeline d'extraction, de transformation et de chargement de données (ETL) avec Python, SQL et des outils cloud.
+- **[Analyse des prix SP95 en Île-de-France](https://github.com/yazidhadjali75-rgb/prix-sp95-ile-de-france)**  
+  Collecte, préparation et analyse de données sur les prix des carburants. Exploitation de BigQuery et création de visualisations avec Looker Studio.
 
-- **🤖 [Classification de SMS & Prédiction immobilière](https://github.com/yazidhadjali75-rgb/projets-ia-data-science)** — *Machine Learning*  
-  Développement de modèles supervisés en Python avec Scikit-learn pour la classification de messages et la prédiction de prix immobiliers.
+- **[Analyse immobilière en Île-de-France](https://github.com/yazidhadjali75-rgb/immobilier-idf-analysis)**  
+  Exploration et traitement de données immobilières DVF, analyse des prix et étude du marché immobilier à partir de données réelles.
 
-- **⚡ Prévision de consommation électrique** — *Data Science & Énergie*  
-  Exploration des données éCO2mix et mise en œuvre de méthodes de prévision à partir de séries temporelles.
+- **[Dashboards SQL & BigQuery](https://github.com/yazidhadjali75-rgb/dashboards-sql-bigquery)**  
+  Requêtage SQL, exploitation de données dans BigQuery et conception de tableaux de bord interactifs avec Looker Studio.
 
-- **🖼️ Compression d'image par SVD** — *Mathématiques appliquées & Calcul scientifique*  
-  Application de la décomposition en valeurs singulières (SVD) et de l'algèbre linéaire à l'analyse et à la compression d'images avec NumPy.
+### ⚙️ Data Engineering & Pipelines
 
+- **[Pipeline de ventes ETL](https://github.com/yazidhadjali75-rgb/pipeline-ventes-etl)**  
+  Conception d'un pipeline de données intégrant extraction, transformation et chargement (ETL), avec Python, SQL, BigQuery et outils cloud.
+
+### 🤖 Machine Learning & Intelligence Artificielle
+
+- **[Classification de SMS & Prédiction immobilière](https://github.com/yazidhadjali75-rgb/projets-ia-data-science)**  
+  Développement de modèles de Machine Learning pour la classification de messages et la prédiction de prix immobiliers avec Python et Scikit-learn.
+
+- **Reconnaissance de chiffres manuscrits (MNIST)**  
+  Projet de reconnaissance automatique de chiffres manuscrits à travers des techniques de Machine Learning et de traitement de données.
+
+- **Prévision de consommation électrique (RTE / éCO2mix)**  
+  Analyse de données énergétiques et mise en œuvre de méthodes de prévision à partir de séries temporelles.
+
+### 🧮 Mathématiques appliquées & Calcul scientifique
+
+- **[Traitement d'image et compression par SVD avec NumPy](https://github.com/yazidhadjali75-rgb/numpy-image-processing)**  
+  Application de l'algèbre linéaire et de la décomposition en valeurs singulières (SVD) pour le traitement, l'analyse et la compression d'images.
+
+
+
+
+- **🖼️ [Traitement d'image & Compression par SVD](https://github.com/yazidhadjali75-rgb/numpy-image-processing)** — *Mathématiques appliquées & Calcul scientifique*  
+  Application de la décomposition en valeurs singulières (SVD) et de l'algèbre linéaire à l'analyse, au traitement et à la compression d'images avec NumPy.
+  
 ## 🎓 Formation
 
 **Licence 3 Mathématiques Appliquées à l'Économie et à la Finance (MAEF)**  
