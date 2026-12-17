@@ -20,7 +20,6 @@ Mon parcours allie fondements mathématiques, statistiques, économétrie et pro
 
 - **🧮 Calcul Scientifique & Applications :** Calcul numérique • Algèbre linéaire appliquée • Méthodes mathématiques • Optimisation • Traitement et compression d'images
 
-
 ## 🚀 Projets & Réalisations
 
 ### 📊 Data Analytics & Business Intelligence
@@ -44,23 +43,14 @@ Mon parcours allie fondements mathématiques, statistiques, économétrie et pro
 - **[Classification de SMS & Prédiction immobilière](https://github.com/yazidhadjali75-rgb/projets-ia-data-science)**  
   Développement de modèles de Machine Learning pour la classification de messages et la prédiction de prix immobiliers avec Python et Scikit-learn.
 
-- **Reconnaissance de chiffres manuscrits (MNIST)**  
-  Projet de reconnaissance automatique de chiffres manuscrits à travers des techniques de Machine Learning et de traitement de données.
-
-- **Prévision de consommation électrique (RTE / éCO2mix)**  
-  Analyse de données énergétiques et mise en œuvre de méthodes de prévision à partir de séries temporelles.
+- **[Prévision de consommation électrique (RTE / éCO2mix)](https://github.com/yazidhadjali75-rgb/prevision-electricite)**  
+  Analyse de données énergétiques et mise en œuvre de méthodes de prévision à partir de séries temporelles avec Python et Scikit-learn.
 
 ### 🧮 Mathématiques appliquées & Calcul scientifique
 
 - **[Traitement d'image et compression par SVD avec NumPy](https://github.com/yazidhadjali75-rgb/numpy-image-processing)**  
   Application de l'algèbre linéaire et de la décomposition en valeurs singulières (SVD) pour le traitement, l'analyse et la compression d'images.
 
-
-
-
-- **🖼️ [Traitement d'image & Compression par SVD](https://github.com/yazidhadjali75-rgb/numpy-image-processing)** — *Mathématiques appliquées & Calcul scientifique*  
-  Application de la décomposition en valeurs singulières (SVD) et de l'algèbre linéaire à l'analyse, au traitement et à la compression d'images avec NumPy.
-  
 ## 🎓 Formation
 
 **Licence 3 Mathématiques Appliquées à l'Économie et à la Finance (MAEF)**  
